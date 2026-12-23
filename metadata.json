@@ -1,0 +1,6 @@
+{
+  "name": "Spotlight Multimedia Studio",
+  "description": "Interactive multimedia and desktop publishing learning platform based on Spotlight On Multimedia and Publications by Jennifer Gipp, featuring five themed studios, 3D flip cards, hands-on simulations, quizzes, robot BUNGA, and a bilingual AI voice assistant.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
